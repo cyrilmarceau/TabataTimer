@@ -573,7 +573,7 @@
 			repositoryURL = "https://github.com/SimplyDanny/SwiftLintPlugins";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.57.0;
+				minimumVersion = 0.64.0;
 			};
 		};
 		F1DD3E652CCE9AF3006B4CEF /* XCRemoteSwiftPackageReference "DurationPicker" */ = {
